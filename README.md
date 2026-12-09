@@ -79,3 +79,8 @@
   <p>Um código de cada vez. Um projeto de cada vez. Sempre evoluindo. 🚀</p>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:312E81,100:0F172A&height=110&section=footer" alt="" />
 </div>
+
+
+
+
+AUTALIZANDO
